@@ -48,12 +48,12 @@ the version, not instead of it.
 
 | Server | Latest release | Status |
 |---|---|---|
-| [`rustjunosmcp`](https://github.com/mechubsec/rustjunosmcp) | [v2.7.5](https://github.com/mechubsec/rustjunosmcp/releases/tag/v2.7.5) | ![status](https://img.shields.io/badge/status-stable-brightgreen) |
-| [`rustpanosmcp`](https://github.com/mechubsec/rustpanosmcp) | [v0.17.1](https://github.com/mechubsec/rustpanosmcp/releases/tag/v0.17.1) | ![status](https://img.shields.io/badge/status-beta-yellow) |
-| [`rustproxmoxmcp`](https://github.com/mechubsec/rustproxmoxmcp) | [v0.12.3](https://github.com/mechubsec/rustproxmoxmcp/releases/tag/v0.12.3) | ![status](https://img.shields.io/badge/status-beta-yellow) |
-| [`rustsdcmcp`](https://github.com/mechubsec/rustsdcmcp) | [v0.8.0](https://github.com/mechubsec/rustsdcmcp/releases/tag/v0.8.0) | ![status](https://img.shields.io/badge/status-beta-yellow) |
-| [`rustmistmcp`](https://github.com/mechubsec/rustmistmcp) | [v0.5.2](https://github.com/mechubsec/rustmistmcp/releases/tag/v0.5.2) | ![status](https://img.shields.io/badge/status-alpha-orange) |
-| [`rustunifimcp`](https://github.com/mechubsec/rustunifimcp) | [v0.6.14](https://github.com/mechubsec/rustunifimcp/releases/tag/v0.6.14) | ![status](https://img.shields.io/badge/status-alpha-orange) |
+| [`rustjunosmcp`](https://github.com/mechubsec/rustjunosmcp) | [v3.2.2](https://github.com/mechubsec/rustjunosmcp/releases/tag/v3.2.2) | ![status](https://img.shields.io/badge/status-stable-brightgreen) |
+| [`rustpanosmcp`](https://github.com/mechubsec/rustpanosmcp) | [v0.18.0](https://github.com/mechubsec/rustpanosmcp/releases/tag/v0.18.0) | ![status](https://img.shields.io/badge/status-beta-yellow) |
+| [`rustproxmoxmcp`](https://github.com/mechubsec/rustproxmoxmcp) | [v0.13.1](https://github.com/mechubsec/rustproxmoxmcp/releases/tag/v0.13.1) | ![status](https://img.shields.io/badge/status-beta-yellow) |
+| [`rustsdcmcp`](https://github.com/mechubsec/rustsdcmcp) | [v0.10.1](https://github.com/mechubsec/rustsdcmcp/releases/tag/v0.10.1) | ![status](https://img.shields.io/badge/status-beta-yellow) |
+| [`rustmistmcp`](https://github.com/mechubsec/rustmistmcp) | [v0.7.1](https://github.com/mechubsec/rustmistmcp/releases/tag/v0.7.1) | ![status](https://img.shields.io/badge/status-alpha-orange) |
+| [`rustunifimcp`](https://github.com/mechubsec/rustunifimcp) | [v0.7.1](https://github.com/mechubsec/rustunifimcp/releases/tag/v0.7.1) | ![status](https://img.shields.io/badge/status-alpha-orange) |
 | [`rustfortimcp`](https://github.com/mechubsec/rustfortimcp) | unreleased | ![status](https://img.shields.io/badge/status-planned-lightgrey) |
 | [`rustopnsmcp`](https://github.com/mechubsec/rustopnsmcp) | unreleased | ![status](https://img.shields.io/badge/status-planned-lightgrey) |
 | [`mecfeedmcp`](https://github.com/mechubsec/mecfeedmcp) | unreleased | ![status](https://img.shields.io/badge/status-planned-lightgrey) |
