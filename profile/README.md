@@ -49,7 +49,7 @@ the version, not instead of it.
 | Server | Latest release | Status |
 |---|---|---|
 | [`rustjunosmcp`](https://github.com/mechubsec/rustjunosmcp) | [v3.2.2](https://github.com/mechubsec/rustjunosmcp/releases/tag/v3.2.2) | ![status](https://img.shields.io/badge/status-stable-brightgreen) |
-| [`rustproxmoxmcp`](https://github.com/mechubsec/rustproxmoxmcp) | [v1.0.0](https://github.com/mechubsec/rustproxmoxmcp/releases/tag/v1.0.0) | ![status](https://img.shields.io/badge/status-stable-brightgreen) |
+| [`rustproxmoxmcp`](https://github.com/mechubsec/rustproxmoxmcp) | [v1.1.2](https://github.com/mechubsec/rustproxmoxmcp/releases/tag/v1.1.2) | ![status](https://img.shields.io/badge/status-stable-brightgreen) |
 | [`rustsdcmcp`](https://github.com/mechubsec/rustsdcmcp) | [v1.0.0](https://github.com/mechubsec/rustsdcmcp/releases/tag/v1.0.0) | ![status](https://img.shields.io/badge/status-stable-brightgreen) |
 | [`rustpanosmcp`](https://github.com/mechubsec/rustpanosmcp) | [v0.18.0](https://github.com/mechubsec/rustpanosmcp/releases/tag/v0.18.0) | ![status](https://img.shields.io/badge/status-beta-yellow) |
 | [`rustunifimcp`](https://github.com/mechubsec/rustunifimcp) | [v0.8.0](https://github.com/mechubsec/rustunifimcp/releases/tag/v0.8.0) | ![status](https://img.shields.io/badge/status-beta-yellow) |
@@ -58,8 +58,8 @@ the version, not instead of it.
 | [`rustopnsmcp`](https://github.com/mechubsec/rustopnsmcp) | unreleased | ![status](https://img.shields.io/badge/status-planned-lightgrey) |
 | [`mecfeedmcp`](https://github.com/mechubsec/mecfeedmcp) | unreleased | ![status](https://img.shields.io/badge/status-planned-lightgrey) |
 
-Only `rustjunosmcp` is tagged `stable`; all are running in the maintainer's
-lab, not production, regardless of version number.
+`rustjunosmcp`, `rustproxmoxmcp` and `rustsdcmcp` are tagged `stable`; all are
+running in a mechub lab, not production, regardless of version number.
 
 ## Start here
 
