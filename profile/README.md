@@ -53,7 +53,7 @@ the version, not instead of it.
 | [`rustsdcmcp`](https://github.com/mechubsec/rustsdcmcp) | [v1.0.0](https://github.com/mechubsec/rustsdcmcp/releases/tag/v1.0.0) | ![status](https://img.shields.io/badge/status-stable-brightgreen) |
 | [`rustpanosmcp`](https://github.com/mechubsec/rustpanosmcp) | [v0.18.0](https://github.com/mechubsec/rustpanosmcp/releases/tag/v0.18.0) | ![status](https://img.shields.io/badge/status-beta-yellow) |
 | [`rustunifimcp`](https://github.com/mechubsec/rustunifimcp) | [v0.10.0](https://github.com/mechubsec/rustunifimcp/releases/tag/v0.10.0) | ![status](https://img.shields.io/badge/status-beta-yellow) |
-| [`rustopnsmcp`](https://github.com/mechubsec/rustopnsmcp) | [v1.0.0](https://github.com/mechubsec/rustopnsmcp/releases/tag/v1.0.0) | ![status](https://img.shields.io/badge/status-beta-yellow) |
+| [`rustopnsmcp`](https://github.com/mechubsec/rustopnsmcp) | [v1.0.1](https://github.com/mechubsec/rustopnsmcp/releases/tag/v1.0.1) | ![status](https://img.shields.io/badge/status-beta-yellow) |
 | [`rustmistmcp`](https://github.com/mechubsec/rustmistmcp) | [v0.7.1](https://github.com/mechubsec/rustmistmcp/releases/tag/v0.7.1) | ![status](https://img.shields.io/badge/status-alpha-orange) |
 | [`rustfortimcp`](https://github.com/mechubsec/rustfortimcp) | unreleased | ![status](https://img.shields.io/badge/status-planned-lightgrey) |
 | [`mecfeedmcp`](https://github.com/mechubsec/mecfeedmcp) | unreleased | ![status](https://img.shields.io/badge/status-planned-lightgrey) |
