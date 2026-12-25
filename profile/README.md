@@ -36,7 +36,7 @@ the hub is where every vendor's MCP server meets, on hardware you own.
 | **MCP servers** | see maturity table below |
 | **Data** | [`ssdf`](https://github.com/mechubsec/ssdf) — sovereign security data fabric |
 | **Evaluation** | [`mechubbench`](https://github.com/mechubsec/mechubbench) — tool-call benchmark corpus and runner for network-automation agents |
-| **Skills & tools** | [`fwskillsshare`](https://github.com/mechubsec/fwskillsshare) · [`firewallintentconverter`](https://github.com/mechubsec/firewallintentconverter) · [`fwconfigsanitizer`](https://github.com/mechubsec/fwconfigsanitizer) · [`srxsync`](https://github.com/mechubsec/srxsync) |
+| **Skills & tools** | [`fwskillsshare`](https://github.com/mechubsec/fwskillsshare) · [`firewallintentconverter`](https://github.com/mechubsec/firewallintentconverter) · [`fwconfigsanitizer`](https://github.com/mechubsec/fwconfigsanitizer) · [`packetwalk`](https://github.com/mechubsec/packetwalk) · [`srxsync`](https://github.com/mechubsec/srxsync) · [`unhunk`](https://github.com/mechubsec/unhunk) |
 | **Bots & agents** | [`mecbots`](https://github.com/mechubsec/mecbots) — small scheduled bots: deterministic reports, local-model advice, scrubbed Discord posts · [`mecagents`](https://github.com/mechubsec/mecagents) — local-model agents on read-only MCP tokens, every finding checked by code (both alpha). Discord is not sovereign: it only receives scrubbed reports, and a self-hosted ntfy option is planned |
 
 ### MCP server maturity
@@ -50,7 +50,7 @@ the version, not instead of it.
 |---|---|---|
 | [`rustjunosmcp`](https://github.com/mechubsec/rustjunosmcp) | [v3.2.2](https://github.com/mechubsec/rustjunosmcp/releases/tag/v3.2.2) | ![status](https://img.shields.io/badge/status-stable-brightgreen) |
 | [`rustproxmoxmcp`](https://github.com/mechubsec/rustproxmoxmcp) | [v1.1.2](https://github.com/mechubsec/rustproxmoxmcp/releases/tag/v1.1.2) | ![status](https://img.shields.io/badge/status-stable-brightgreen) |
-| [`rustsdcmcp`](https://github.com/mechubsec/rustsdcmcp) | [v1.0.0](https://github.com/mechubsec/rustsdcmcp/releases/tag/v1.0.0) | ![status](https://img.shields.io/badge/status-stable-brightgreen) |
+| [`rustsdcmcp`](https://github.com/mechubsec/rustsdcmcp) | [v1.1.0](https://github.com/mechubsec/rustsdcmcp/releases/tag/v1.1.0) | ![status](https://img.shields.io/badge/status-stable-brightgreen) |
 | [`rustpanosmcp`](https://github.com/mechubsec/rustpanosmcp) | [v0.18.0](https://github.com/mechubsec/rustpanosmcp/releases/tag/v0.18.0) | ![status](https://img.shields.io/badge/status-beta-yellow) |
 | [`rustunifimcp`](https://github.com/mechubsec/rustunifimcp) | [v0.10.0](https://github.com/mechubsec/rustunifimcp/releases/tag/v0.10.0) | ![status](https://img.shields.io/badge/status-beta-yellow) |
 | [`rustopnsmcp`](https://github.com/mechubsec/rustopnsmcp) | [v1.0.1](https://github.com/mechubsec/rustopnsmcp/releases/tag/v1.0.1) | ![status](https://img.shields.io/badge/status-beta-yellow) |
@@ -66,7 +66,7 @@ running in a mechub lab, not production, regardless of version number.
 - **Foundation:** Start with [`mecmcp`](https://github.com/mechubsec/mecmcp) for shared MCP orchestration and deterministic change-control foundations.
 - **MCP servers:** Try [`rustjunosmcp`](https://github.com/mechubsec/rustjunosmcp) first, or [`rustunifimcp`](https://github.com/mechubsec/rustunifimcp) as a second released vendor-facing example.
 - **Data:** Explore [`ssdf`](https://github.com/mechubsec/ssdf) for the sovereign security data fabric.
-- **Skills & tools:** Use [`fwskillsshare`](https://github.com/mechubsec/fwskillsshare), [`firewallintentconverter`](https://github.com/mechubsec/firewallintentconverter), [`fwconfigsanitizer`](https://github.com/mechubsec/fwconfigsanitizer), or [`srxsync`](https://github.com/mechubsec/srxsync) for focused operator utilities.
+- **Skills & tools:** Use [`fwskillsshare`](https://github.com/mechubsec/fwskillsshare), [`firewallintentconverter`](https://github.com/mechubsec/firewallintentconverter), [`fwconfigsanitizer`](https://github.com/mechubsec/fwconfigsanitizer), or [`srxsync`](https://github.com/mechubsec/srxsync) for focused operator utilities. Paste an SRX config into [`packetwalk`](https://github.com/mechubsec/packetwalk) to see where a packet gets stopped, and run [`unhunk`](https://github.com/mechubsec/unhunk) on a git change to find the parts no test notices.
 - **Bots & agents:** Read [`mecbots`](https://github.com/mechubsec/mecbots) to build a first bot, then [`mecagents`](https://github.com/mechubsec/mecagents) for the riskier tier: a local model with skills and read-only tools, graded by code.
 
 Get in touch / testers wanted: for questions, ideas, or testing feedback, join the [mechub Discussions](https://github.com/orgs/mechubsec/discussions). Report vulnerabilities privately via [SECURITY.md](https://github.com/mechubsec/.github/blob/main/SECURITY.md).
