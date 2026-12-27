@@ -5,13 +5,20 @@ an operator: state the value, show the maturity, explain the project, and give
 the shortest safe path to a first local run.
 
 ```markdown
+<p align="center"><img src="docs/assets/mechub-mark.svg" width="64" alt="mechub mark"></p>
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="docs/assets/core-axiom.svg">
+    <img src="docs/assets/core-axiom-light.svg" width="604" alt="Core axiom: Deterministic decides. The model explains. A human approves.">
+  </picture>
+</p>
+
 # <project name>
 
-<One sentence describing the value this project provides.>
+> a mechub project — <one sentence describing the value this project provides>
 
 ![Status: <Planned|Alpha|Beta|Stable>](https://img.shields.io/badge/status-<planned|alpha|beta|stable>-<color>)
-
-a mechub project — sovereign AI operations for network and security teams
 
 <Two or three sentences explaining what the project does, who it is for, and
 what it connects to or produces.>
@@ -50,8 +57,9 @@ support.
 
 ## README maintenance rules
 
+- Copy the mark and both Core Axiom images from [`profile/`](profile/) unchanged and
+  show the axiom once, directly below the mark.
 - Keep the value statement to one sentence and put it before the badge.
-- Keep the canonical subtitle exactly as shown in the template.
 - Put release history and release narrative in `CHANGELOG.md`.
 - Put lab notes, experiments, and deployment observations in `docs/`.
 - Tool-count badges must match the release they describe. If a count is from

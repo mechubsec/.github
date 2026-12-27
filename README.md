@@ -1,12 +1,17 @@
+<p align="center"><img src="profile/mechub-mark.svg" width="64" alt="mechub mark"></p>
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="profile/core-axiom.svg">
+    <img src="profile/core-axiom-light.svg" width="604" alt="Core axiom: Deterministic decides. The model explains. A human approves.">
+  </picture>
+</p>
+
 # .github
 
 <!-- mechub-version: unreleased -->
 
-```
-●───●
-     \        m e c h u b
-  ●───●───●   deterministic decides · the model explains · a human approves
-```
+> a mechub project — default community health files and shared workflows
 
 Default community health files for [`mechubsec`](https://github.com/mechubsec).
 GitHub applies the files here to any public repository under this organization that

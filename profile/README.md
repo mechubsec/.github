@@ -1,10 +1,16 @@
 <p align="center"><img src="https://raw.githubusercontent.com/mechubsec/.github/main/profile/mechub-mark.svg" width="96" alt="mechub mark"></p>
 
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/mechubsec/.github/main/profile/core-axiom.svg">
+    <img src="https://raw.githubusercontent.com/mechubsec/.github/main/profile/core-axiom-light.svg" width="604" alt="Core axiom: Deterministic decides. The model explains. A human approves.">
+  </picture>
+</p>
+
 <h1 align="center">mechub</h1>
 
 <p align="center">
-  <b>sovereign network-security automation</b><br>
-  <sub>deterministic decides · the model explains · a human approves</sub>
+  <b>sovereign network-security automation</b>
 </p>
 
 ---
