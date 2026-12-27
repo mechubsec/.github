@@ -8,8 +8,9 @@ overstating maturity or vendor relationships.
 
 - The first H1 must equal the exact repository name. Preserve names such as
   `rustjunosmcp`; do not insert a dash to make `rust-junosmcp`.
-- Use the subtitle `sovereign AI operations for network and security teams` in
-  every repository README.
+- Open with the orange mechub mark, then the Core Axiom bar, then the H1. See
+  [`README-TEMPLATE.md`](README-TEMPLATE.md).
+- Follow the H1 with `a mechub project — <one concrete sentence>`.
 - Use one status label only: `Planned`, `Alpha`, `Beta`, or `Stable`.
 - Do not use `In production` for a maintainer's homelab. Write `running in the
   maintainer's lab` when that is the evidence available.
