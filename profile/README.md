@@ -1,4 +1,4 @@
-<p align="center"><img src="https://raw.githubusercontent.com/mechubsec/.github/main/profile/mechub-mark.svg" width="96" alt="mechub mark"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/mechubsec/.github/main/profile/mechub-mark.svg" width="64" alt="mechub mark"></p>
 
 <p align="center">
   <picture>
@@ -9,83 +9,84 @@
 
 <h1 align="center">mechub</h1>
 
-<p align="center">
-  <b>sovereign network-security automation</b>
-</p>
+Self-hosted tools for people who run firewalls and networks. AI agents reach your devices only through servers that limit and record what each one may do. By default, an agent’s configuration changes wait until a second person approves them.
+
+## Projects
+
+### MCP servers
+
+| Server | Works with | Release |
+|---|---|---|
+| [rustjunosmcp](https://github.com/mechubsec/rustjunosmcp) | Juniper Junos: SRX firewalls and EX switches | [![rustjunosmcp release](https://img.shields.io/github/v/release/mechubsec/rustjunosmcp?label=&color=BA3909)](https://github.com/mechubsec/rustjunosmcp/releases/latest) |
+| [rustpanosmcp](https://github.com/mechubsec/rustpanosmcp) | Palo Alto Networks PAN-OS firewalls | [![rustpanosmcp release](https://img.shields.io/github/v/release/mechubsec/rustpanosmcp?label=&color=BA3909)](https://github.com/mechubsec/rustpanosmcp/releases/latest) |
+| [rustsdcmcp](https://github.com/mechubsec/rustsdcmcp) | HPE Juniper Security Director Cloud | [![rustsdcmcp release](https://img.shields.io/github/v/release/mechubsec/rustsdcmcp?label=&color=BA3909)](https://github.com/mechubsec/rustsdcmcp/releases/latest) |
+| [rustmistmcp](https://github.com/mechubsec/rustmistmcp) | HPE Juniper Mist | [![rustmistmcp release](https://img.shields.io/github/v/release/mechubsec/rustmistmcp?label=&color=BA3909)](https://github.com/mechubsec/rustmistmcp/releases/latest) |
+| [rustopnsmcp](https://github.com/mechubsec/rustopnsmcp) | OPNsense | [![rustopnsmcp release](https://img.shields.io/github/v/release/mechubsec/rustopnsmcp?label=&color=BA3909)](https://github.com/mechubsec/rustopnsmcp/releases/latest) |
+| [rustunifimcp](https://github.com/mechubsec/rustunifimcp) | Ubiquiti UniFi Network | [![rustunifimcp release](https://img.shields.io/github/v/release/mechubsec/rustunifimcp?label=&color=BA3909)](https://github.com/mechubsec/rustunifimcp/releases/latest) |
+| [rustproxmoxmcp](https://github.com/mechubsec/rustproxmoxmcp) | Proxmox VE | [![rustproxmoxmcp release](https://img.shields.io/github/v/release/mechubsec/rustproxmoxmcp?label=&color=BA3909)](https://github.com/mechubsec/rustproxmoxmcp/releases/latest) |
+| [mecfeedmcp](https://github.com/mechubsec/mecfeedmcp) | Threat-intel block feeds that firewalls pull | unreleased |
+| [rustfortimcp](https://github.com/mechubsec/rustfortimcp) | Fortinet FortiGate (no code yet) | unreleased |
+
+Not every server is ready for production gear. The [server list](https://github.com/mechubsec/mecmcp/blob/main/docs/reference.md#servers-built-on-mecmcp) says which are stable, beta, alpha or planned. Those with a release run in the maintainer’s lab, not in production.
+
+### Tools, agents and libraries
+
+| Project | What it does |
+|---|---|
+| [packetwalk](https://github.com/mechubsec/packetwalk) | Shows where a packet stops in a Juniper SRX configuration |
+| [samewall](https://github.com/mechubsec/samewall) | Checks whether two firewall configurations treat every packet the same |
+| [firewallintentconverter](https://github.com/mechubsec/firewallintentconverter) | Converts firewall configurations to Juniper SRX in the browser, as a draft to review |
+| [fwconfigsanitizer](https://github.com/mechubsec/fwconfigsanitizer) | Removes addresses, names and passwords from a configuration, offline |
+| [srxsync](https://github.com/mechubsec/srxsync) | Copies policies, objects, NAT and zones from one Juniper SRX to others |
+| [fwskillsshare](https://github.com/mechubsec/fwskillsshare) | Skills that teach an AI agent to audit, convert and design firewall configurations |
+| [ssdf](https://github.com/mechubsec/ssdf) | Collects security logs and lets an agent query them through MCP tools |
+| [mecbots](https://github.com/mechubsec/mecbots) | Small scheduled bots that report on a lab |
+| [mecagents](https://github.com/mechubsec/mecagents) | Agents on local models with read-only tools, checked by code |
+| [onlythis](https://github.com/mechubsec/onlythis) | Tests whether a firewall change opened only what the ticket asked for |
+| [mechubbench](https://github.com/mechubsec/mechubbench) | Scores local models on network automation tasks |
+| [unhunk](https://github.com/mechubsec/unhunk) | Finds the parts of a git change that no test notices |
+| [mecmcp](https://github.com/mechubsec/mecmcp) | The Rust library that all the MCP servers are built on |
+| [rustnetconf](https://github.com/mechubsec/rustnetconf) | NETCONF client library for Rust, and a command-line tool |
+| [rustez](https://github.com/mechubsec/rustez) | Junos automation library for Rust and Python |
+
+## How to install
+
+### Manual
+
+Each project installs on its own. Open it from the tables above and follow the install steps in its README.
+
+### With an AI agent
+
+Paste this into your AI coding agent, with the project’s name in place of PROJECT:
+
+```text
+Install https://github.com/mechubsec/PROJECT by following the install steps in its README.
+First tell me what it needs, how mature it is and what it will be able to reach.
+Ask me where to run it, and ask before you install anything.
+If the project publishes checksums or signatures, verify them and stop if a check fails.
+Never ask me to paste a password, token or private key, and never turn off TLS or host-key checks.
+Show me every command, and stop for my approval before you start a service, connect to a
+device or change anything.
+```
+
+## How to use
+
+| You want to | Start with |
+|---|---|
+| Let an agent read Juniper firewalls and switches, or change them with approval | [rustjunosmcp](https://github.com/mechubsec/rustjunosmcp) |
+| See why a packet is blocked, without a device | [packetwalk](https://github.com/mechubsec/packetwalk) |
+| Remove private details from a configuration before you share it | [fwconfigsanitizer](https://github.com/mechubsec/fwconfigsanitizer) |
+| Give your agent firewall skills | [fwskillsshare](https://github.com/mechubsec/fwskillsshare) |
+| Test a model on safe firewall changes | [onlythis](https://github.com/mechubsec/onlythis) |
+
+[About mechub](https://github.com/mechubsec/.github/blob/main/docs/about.md) covers the name, the principles and how the projects fit together. For questions, ideas or test results, join the [discussions](https://github.com/orgs/mechubsec/discussions). Report a vulnerability privately, as the [security policy](https://github.com/mechubsec/.github/blob/main/SECURITY.md) describes.
+
+## Version history
+
+Projects with releases list their versions in their own changelog or on their releases page.
 
 ---
 
-mechub is an ecosystem of self-hosted, MCP-driven automation for the people
-who run firewalls, networks, and security operations at scale. It puts real
-AI leverage in every operator's hands **without one byte of operational data
-leaving the building, and with better attribution than before AI arrived.**
+> **Unofficial / community project.** This is an independent project. It is not affiliated with, endorsed by, sponsored by or supported by Hewlett Packard Enterprise, Juniper Networks, Palo Alto Networks, Fortinet, Cisco, Check Point, SonicWall, Huawei, Ubiquiti, Proxmox Server Solutions or Deciso (OPNsense). Product names and trademarks belong to their owners and are used only to say what this software works with. For product support and licensing, contact the vendor.
 
-A gateway-brokered agent platform, not a chatbot with credentials: agents
-reach infrastructure only through MCP servers fronting each management plane,
-every tool call is scoped and audited, and autonomy is granted rung by rung,
-enforced by token scope at the server rather than by prompt.
-
-## The name
-
-**mechub** — **M**achine **E**xecuted & **C**hecked · **Hub**.
-
-It started as *mechanic hub*: a workshop for network-security tools you can
-open up and work on. It now also says how they work — machines execute the
-change, deterministic checks decide whether it stands, a human approves, and
-the hub is where every vendor's MCP server meets, on hardware you own.
-
-## The ecosystem
-
-| Layer | Projects |
-|---|---|
-| **Foundation** | [`mecmcp`](https://github.com/mechubsec/mecmcp) · [`rustnetconf`](https://github.com/mechubsec/rustnetconf) · [`rustez`](https://github.com/mechubsec/rustez) |
-| **MCP servers** | see maturity table below |
-| **Data** | [`ssdf`](https://github.com/mechubsec/ssdf) — sovereign security data fabric |
-| **Evaluation** | [`mechubbench`](https://github.com/mechubsec/mechubbench) — tool-call benchmark corpus and runner for network-automation agents · [`onlythis`](https://github.com/mechubsec/onlythis) — hardware-free test of safe firewall change: did the change open only what the ticket asked for? |
-| **Skills & tools** | [`fwskillsshare`](https://github.com/mechubsec/fwskillsshare) · [`firewallintentconverter`](https://github.com/mechubsec/firewallintentconverter) · [`fwconfigsanitizer`](https://github.com/mechubsec/fwconfigsanitizer) · [`packetwalk`](https://github.com/mechubsec/packetwalk) · [`samewall`](https://github.com/mechubsec/samewall) · [`srxsync`](https://github.com/mechubsec/srxsync) · [`unhunk`](https://github.com/mechubsec/unhunk) |
-| **Bots & agents** | [`mecbots`](https://github.com/mechubsec/mecbots) — small scheduled bots: deterministic reports, local-model advice, scrubbed Discord posts · [`mecagents`](https://github.com/mechubsec/mecagents) — local-model agents on read-only MCP tokens, every finding checked by code (both alpha). Discord is not sovereign: it only receives scrubbed reports, and a self-hosted ntfy option is planned |
-
-### MCP server maturity
-
-Version numbers alone don't carry the maturity story — a server can sit on a
-low 0.x for a long time because its vendor surface is small, not because it's
-less field-tested. The status column is the honest signal; read it alongside
-the version, not instead of it.
-
-| Server | Latest release | Status |
-|---|---|---|
-| [`rustjunosmcp`](https://github.com/mechubsec/rustjunosmcp) | [v3.3.2](https://github.com/mechubsec/rustjunosmcp/releases/tag/v3.3.2) | ![status](https://img.shields.io/badge/status-stable-brightgreen) |
-| [`rustproxmoxmcp`](https://github.com/mechubsec/rustproxmoxmcp) | [v1.2.1](https://github.com/mechubsec/rustproxmoxmcp/releases/tag/v1.2.1) | ![status](https://img.shields.io/badge/status-stable-brightgreen) |
-| [`rustsdcmcp`](https://github.com/mechubsec/rustsdcmcp) | [v1.1.1](https://github.com/mechubsec/rustsdcmcp/releases/tag/v1.1.1) | ![status](https://img.shields.io/badge/status-stable-brightgreen) |
-| [`rustpanosmcp`](https://github.com/mechubsec/rustpanosmcp) | [v0.19.2](https://github.com/mechubsec/rustpanosmcp/releases/tag/v0.19.2) | ![status](https://img.shields.io/badge/status-beta-yellow) |
-| [`rustunifimcp`](https://github.com/mechubsec/rustunifimcp) | [v0.10.1](https://github.com/mechubsec/rustunifimcp/releases/tag/v0.10.1) | ![status](https://img.shields.io/badge/status-beta-yellow) |
-| [`rustopnsmcp`](https://github.com/mechubsec/rustopnsmcp) | [v1.1.2](https://github.com/mechubsec/rustopnsmcp/releases/tag/v1.1.2) | ![status](https://img.shields.io/badge/status-beta-yellow) |
-| [`rustmistmcp`](https://github.com/mechubsec/rustmistmcp) | [v0.8.2](https://github.com/mechubsec/rustmistmcp/releases/tag/v0.8.2) | ![status](https://img.shields.io/badge/status-alpha-orange) |
-| [`rustfortimcp`](https://github.com/mechubsec/rustfortimcp) | unreleased | ![status](https://img.shields.io/badge/status-planned-lightgrey) |
-| [`mecfeedmcp`](https://github.com/mechubsec/mecfeedmcp) | unreleased | ![status](https://img.shields.io/badge/status-planned-lightgrey) |
-
-`rustjunosmcp`, `rustproxmoxmcp` and `rustsdcmcp` are tagged `stable`; all are
-running in a mechub lab, not production, regardless of version number.
-
-## Start here
-
-- **Foundation:** Start with [`mecmcp`](https://github.com/mechubsec/mecmcp) for shared MCP orchestration and deterministic change-control foundations.
-- **MCP servers:** Try [`rustjunosmcp`](https://github.com/mechubsec/rustjunosmcp) first, or [`rustunifimcp`](https://github.com/mechubsec/rustunifimcp) as a second released vendor-facing example.
-- **Data:** Explore [`ssdf`](https://github.com/mechubsec/ssdf) for the sovereign security data fabric.
-- **Skills & tools:** Use [`fwskillsshare`](https://github.com/mechubsec/fwskillsshare), [`firewallintentconverter`](https://github.com/mechubsec/firewallintentconverter), [`fwconfigsanitizer`](https://github.com/mechubsec/fwconfigsanitizer), or [`srxsync`](https://github.com/mechubsec/srxsync) for focused operator utilities. Paste an SRX config into [`packetwalk`](https://github.com/mechubsec/packetwalk) to see where a packet gets stopped, compare two firewall configs with [`samewall`](https://github.com/mechubsec/samewall) to see whether they treat every packet the same (SRX, FortiGate, PAN-OS and ASA; only SRX and PAN-OS rule matching was checked on real devices), and run [`unhunk`](https://github.com/mechubsec/unhunk) on a git change to find the parts no test notices.
-- **Evaluation:** Point a model at [`onlythis`](https://github.com/mechubsec/onlythis), or work a ticket yourself in its offline page, to see whether a firewall change on a simulated SRX opened only what the ticket asked for. [`mechubbench`](https://github.com/mechubsec/mechubbench) scores the tool calls of network-automation agents.
-- **Bots & agents:** Read [`mecbots`](https://github.com/mechubsec/mecbots) to build a first bot, then [`mecagents`](https://github.com/mechubsec/mecagents) for the riskier tier: a local model with skills and read-only tools, graded by code.
-
-Get in touch / testers wanted: for questions, ideas, or testing feedback, join the [mechub Discussions](https://github.com/orgs/mechubsec/discussions). Report vulnerabilities privately via [SECURITY.md](https://github.com/mechubsec/.github/blob/main/SECURITY.md).
-
-## Principles
-
-- **Self-hosted by default.** Your realm, your models, your rules.
-- **Deterministic decides.** Code makes the safety-relevant call; the model
-  explains it; a human approves it.
-- **Honest maturity.** If something is partial or unverified, we say so.
-
-Public mechub projects are MIT licensed. Report vulnerabilities privately via
-the **Security** tab of the affected repository.
-
-<p align="center"><sub>🌐 <a href="https://mechub.org">mechub.org</a></sub></p>
+<p align="center"><sub>a mechub project · <a href="https://mechub.org">mechub.org</a></sub></p>

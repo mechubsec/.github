@@ -7,86 +7,68 @@
   </picture>
 </p>
 
-# .github
+<h1 align="center">.github</h1>
 
 <!-- mechub-version: unreleased -->
 
-> a mechub project — default community health files and shared workflows
+<p align="center">
+  <a href="https://github.com/mechubsec/.github/actions/workflows/security.yml"><img alt="CI" src="https://github.com/mechubsec/.github/actions/workflows/security.yml/badge.svg"></a>
+</p>
 
-Default community health files for [`mechubsec`](https://github.com/mechubsec).
-GitHub applies the files here to any public repository under this organization that
-does not provide its own:
+Shared files for the [mechubsec](https://github.com/mechubsec) organization: the organization page, default community files, templates and reusable GitHub workflows.
 
-- [`SECURITY.md`](SECURITY.md) — how to report a vulnerability (GitHub Private
-  Vulnerability Reporting)
-- [`CONTRIBUTING.md`](CONTRIBUTING.md) — contribution guidelines
-- [`CODE_OF_CONDUCT.md`](CODE_OF_CONDUCT.md) — expected conduct
+## How to install
 
-A repository can override any of these by committing its own copy.
+### Manual
 
-## Templates (not inherited)
+There is nothing to install for the community files. GitHub shows [SECURITY.md](SECURITY.md), [CONTRIBUTING.md](CONTRIBUTING.md) and [CODE_OF_CONDUCT.md](CODE_OF_CONDUCT.md) in every public mechubsec repository that has no copy of its own.
 
-Some configuration files must live in each repository and cannot be inherited:
+To add the shared secret scan to a repository, create `.github/workflows/security.yml` there. Replace `COMMIT` with the full SHA of the newest commit on `main` here:
 
-- [`dependabot/`](dependabot/) — Dependabot version update configuration template.
-  Copy `dependabot/dependabot.yml` to your repo's `.github/dependabot.yml`.
+```yaml
+name: security
+on:
+  push:
+    branches: [main]
+  pull_request:
+permissions:
+  contents: read
+jobs:
+  secrets:
+    uses: mechubsec/.github/.github/workflows/gitleaks.yml@COMMIT
+```
 
-See each template directory's README for usage instructions.
+### With an AI agent
 
-## Reusable workflows
+Paste this into your AI coding agent, inside a clone of the mechubsec repository:
 
-- [`.github/workflows/gitleaks.yml`](.github/workflows/gitleaks.yml) — secret
-  scan with the pinned gitleaks binary (no license needed). Call it from any
-  mechubsec repo, pinned to a commit SHA:
+```text
+Add the mechubsec shared files to this repository, following the README of
+https://github.com/mechubsec/.github. You need git and the GitHub CLI (gh).
+Get the commit to pin with "gh api repos/mechubsec/.github/commits/main -q .sha".
+Create .github/workflows/security.yml from the README, with that SHA in place of COMMIT.
+If the repository has no .github/dependabot.yml, copy dependabot/dependabot.yml from
+mechubsec/.github, follow the notes at its top and keep only the ecosystems this repository uses.
+Show me the diff, and stop for my approval before you commit or push.
+```
 
-  ```yaml
-  jobs:
-    secrets:
-      uses: mechubsec/.github/.github/workflows/gitleaks.yml@<commit sha>
-  ```
+## How to use
 
-  It scans the PR (base..head) or push (before..after) range, as
-  gitleaks-action did; manual/scheduled runs scan full history. It picks up
-  the caller's `.gitleaks.toml` if present. Bump the gitleaks
-  version here, once, then update callers' pinned SHA.
+| File | What it is for |
+|------|----------------|
+| [README-TEMPLATE.md](README-TEMPLATE.md) | The layout of every mechub README |
+| [STYLE_GUIDE.md](STYLE_GUIDE.md) | Names, wording and repository descriptions |
+| [dependabot/](dependabot/) | A Dependabot configuration to copy, because repositories can’t inherit it |
+| [gitleaks.yml](.github/workflows/gitleaks.yml) | Reusable workflow: secret scan |
+| [readme-version.yml](.github/workflows/readme-version.yml) | Reusable workflow: checks the version that a README declares |
+| [profile/README.md](profile/README.md) | The organization page |
 
-- [`.github/workflows/readme-version.yml`](.github/workflows/readme-version.yml) —
-  fails if a repo's README.md doesn't declare its released version, or
-  declares the wrong one. Call it from any mechubsec repo, pinned to a
-  commit SHA:
+The [workflow reference](docs/workflows.md) covers what each workflow scans, how to pin it and the `mechub-version` marker.
 
-  ```yaml
-  jobs:
-    readme-version:
-      uses: mechubsec/.github/.github/workflows/readme-version.yml@<commit sha>
-  ```
+## Version history
 
-  ### The `mechub-version` marker convention
+This repository has no releases. Pin a commit and read the [commit history](https://github.com/mechubsec/.github/commits/main) before you move the pin.
 
-  Every repo's README.md carries one HTML-comment marker line, invisible
-  when rendered on GitHub, ideally near the top:
+---
 
-  ```md
-  <!-- mechub-version: v0.18.1 -->
-  ```
-
-  or, for a repo with no release yet:
-
-  ```md
-  <!-- mechub-version: unreleased -->
-  ```
-
-  CI checks the marker deterministically rather than parsing README prose
-  (existing READMEs state their version inconsistently — a blockquote, a
-  prose paragraph, or not at all — and regexing free-form text to gate CI is
-  exactly the non-deterministic parsing Mechub's house rule warns against):
-
-  - If the repo has a `v*` tag, the marker must equal the latest one
-    exactly (by version sort).
-  - If the repo has no `v*` tag yet, the marker must be exactly
-    `unreleased`.
-  - A missing marker always fails the check.
-
-  The checker is [`.github/scripts/check-readme-version.sh`](.github/scripts/check-readme-version.sh),
-  with fixture-based tests in
-  [`.github/scripts/test-check-readme-version.sh`](.github/scripts/test-check-readme-version.sh).
+<p align="center"><sub>a mechub project · <a href="https://github.com/mechubsec">github.com/mechubsec</a></sub></p>
