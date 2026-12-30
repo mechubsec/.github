@@ -17,8 +17,9 @@
 
 mechub is an ecosystem of self-hosted, MCP-driven automation for the people
 who run firewalls, networks, and security operations at scale. It puts real
-AI leverage in every operator's hands **without one byte of operational data
-leaving the building, and with better attribution than before AI arrived.**
+AI leverage in every operator's hands: **with local models, not one byte of
+operational data leaves the building, and attribution is better than before AI
+arrived.**
 
 A gateway-brokered agent platform, not a chatbot with credentials: agents
 reach infrastructure only through MCP servers fronting each management plane,
