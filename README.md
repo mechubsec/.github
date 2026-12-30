@@ -13,6 +13,7 @@
 
 <p align="center">
   <a href="https://github.com/mechubsec/.github/actions/workflows/security.yml"><img alt="CI" src="https://github.com/mechubsec/.github/actions/workflows/security.yml/badge.svg"></a>
+  <a href="LICENSE"><img alt="License: MIT" src="https://img.shields.io/badge/license-MIT-393834.svg"></a>
 </p>
 
 Shared files for the [mechubsec](https://github.com/mechubsec) organization: the organization page, default community files, templates and reusable GitHub workflows.
