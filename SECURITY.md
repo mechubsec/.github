@@ -13,7 +13,10 @@ vulnerabilities in our own code seriously.
 
 Report suspected vulnerabilities **privately** through GitHub's
 **"Report a vulnerability"** button on the **Security** tab of the affected
-repository (GitHub Private Vulnerability Reporting). This keeps the report
+repository (GitHub Private Vulnerability Reporting). If that repository has no
+such button, use the
+[private form on mechubsec/.github](https://github.com/mechubsec/.github/security/advisories/new)
+and name the affected repository in your report. This keeps the report
 confidential until a fix is available.
 
 **Do not open a public issue for a security problem.**
