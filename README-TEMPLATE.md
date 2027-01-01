@@ -49,6 +49,13 @@ Versions and the features added in each one are in [CHANGELOG.md](CHANGELOG.md).
 - **Name.** The H1 is the repository name, exactly as the slug is written. GitHub draws a line under it, so do not add `---` there.
 - **Badges.** Version, CI and license, in one row. For a published package, use its crates.io, npm or PyPI badge. Leave out a badge that has nothing to show. The license appears nowhere else in the README.
 - **Description.** One to three plain sentences on what the project does. Say so here if it is alpha, beta or not usable yet.
+- **Screenshot.** Only for a project with an app or a web page; it follows the description directly. Show one image of the current version’s main view, with sample or made-up data only: no real addresses, hostnames, serials or customer data. Replace it when the interface changes visibly. Write alt text that says what the view shows, and use this markup:
+
+  ```markdown
+  <p align="center">
+    <img src="docs/images/VIEW.png" alt="REPO showing WHAT THE VIEW SHOWS" width="900">
+  </p>
+  ```
 - **How to install.** *Manual* has the requirements and the exact commands. *With an AI agent* has a prompt in a fenced `text` block that works when pasted alone. It uses the same commands, never asks for a password or key, and stops for approval before it changes a device or a running system.
 - **How to use.** The main commands, the flags people need, and one short code sample for a library. Link longer detail, in `docs/reference.md`, at the end.
 - **Version history.** One line that links to the changelog. Release notes go there, not in the README.
