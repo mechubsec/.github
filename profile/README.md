@@ -87,7 +87,10 @@ Get in touch / testers wanted: for questions, ideas, or testing feedback, join t
 - **Honest maturity.** If something is partial or unverified, we say so.
 
 Public mechub projects are MIT licensed. Report vulnerabilities privately via
-the **Security** tab of the affected repository.
+the **Security** tab of the affected repository. If it has no
+**"Report a vulnerability"** button, use the
+[private form on mechubsec/.github](https://github.com/mechubsec/.github/security/advisories/new)
+and name the affected repository in your report.
 
 <p align="center"><sub>🌐 <a href="https://mechub.org">mechub.org</a></sub></p>
 
